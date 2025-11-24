@@ -33,7 +33,6 @@ class Tree {
             console.log(iterations);
 
             if (x === this.target[0] && y === this.target[1]) {
-                this.found = true;
                 return new Node (this.target, curr.path);
             }
 
