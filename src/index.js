@@ -1,3 +1,3 @@
-import { knightMoves } from "./knightsTravails.js";
+import { knightMoves } from "./knightsTravailsOptimized.js";
 
-let test = knightMoves([0, 0], [2, 4]);
+let test = knightMoves([0, 0], [7, 7]);
